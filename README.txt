@@ -1,1 +1,2 @@
-IRON FIT V2.6. Export backup first. Upload all seven files to repository root. Anatomy artwork generated for IRON FIT; overlays are approximate, based on existing exercise target labels, not clinically validated. Same storage key as V2.5. Test on phone after deployment. Do not upload personal backups.
+IRON FIT V2.7 Pro Design Edition
+Back up from Settings before uploading all seven files to the existing repository root. Same ironfit-v1 storage key. Online exercise photos and hero depend on Free Exercise DB; fallback available. Anatomy approximate. No live AI, cloud sync or Apple Health.
