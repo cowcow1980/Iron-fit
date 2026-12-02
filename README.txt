@@ -1,2 +1,1 @@
-IRON FIT V2.7 Pro Design Edition
-Back up from Settings before uploading all seven files to the existing repository root. Same ironfit-v1 storage key. Online exercise photos and hero depend on Free Exercise DB; fallback available. Anatomy approximate. No live AI, cloud sync or Apple Health.
+IRON FIT V2.9 Smart Connect Edition. Configure smart-config.js before publishing. Upload only website files to existing repository root. Same local storage key as V2.8. AI requires verified invited account and configured Worker. No cloud sync. See SETUP.txt in release package.
