@@ -1,2 +1,1 @@
-IRON FIT V2.1
-Back up V2.0 first. Upload all six files to the existing repository root. Refresh after deployment. Exercise video search links require internet; muscle maps are schematic. Data remains local.
+IRON FIT V2.2 — 109 exercises. Back up in Settings before upgrading. Upload all six files to repository root, commit, then reload online. Same localStorage key and original exercise indices. Added search, filters, steps, alternatives and timed cardio. Original schematic images retained; new entries have external video search links, not embedded realistic images or animations. No live AI or cloud sync. Do not upload personal backups.
