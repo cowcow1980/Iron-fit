@@ -1,1 +1,2 @@
-Back up V1 in Settings first. Upload index.html, manifest.json, sw.js, icon-192.png and icon-512.png to the existing repository root. Commit changes. Open the existing Pages URL online before testing offline. Data remains in the same localStorage key on the same browser/origin. Export/import to move between devices. No live AI or Apple Health. Exercise illustrations are generic movement schematics, not exact demonstrations. Planner is rule-based; choose recovery days yourself. Calorie target is an editable placeholder. Do not upload personal backups to GitHub.
+IRON FIT V2.1
+Back up V2.0 first. Upload all six files to the existing repository root. Refresh after deployment. Exercise video search links require internet; muscle maps are schematic. Data remains local.
